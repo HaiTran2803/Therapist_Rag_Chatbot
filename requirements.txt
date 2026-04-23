@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+streamlit
+faiss-cpu
+sentence-transformers
+datasets
+numpy
+requests
+redis
+transformers
+torch
